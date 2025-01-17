@@ -7,6 +7,7 @@
     <title>Ahmed Ehab</title>
     <link rel="stylesheet" href="css-reset.css">
     <link rel="stylesheet" href="new.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
@@ -19,21 +20,10 @@
                 </a>
             </div>
             <nav>
-                <a href="#" class="mybutton">ABOUT</a>
-                <a href="#" class="mybutton">CONTACT</a>
+                <a href="#footer" class="mybutton">CONTACT</a>
             </nav>
 
-            <div class="mob-wrapper">
-
-                <img src="images/icon-burger-menu.svg" alt="Mobile Menu Icon" style="width: 40px;" class="burgermenu">
-
-                <div class="mob-nav">
-                    <a href="#" class="navbutton">ABOUT</a>
-                    <a href="#" class="navbutton">CONTACT</a>
-                </div>
-
-
-            </div>
+          
 
         </header>
     </div>
@@ -44,14 +34,22 @@
     <section>
         <div class="intro">
             <h1>Ahmed Ehab Elsepaey</h1>
-
+            <br></br>
             <span class="dis">
                 Software Engineer
-                <br> <br>
                 (Flutter Developer)
             </span>
+            <div class="overview">
+                <p id="overview-text">
+                    I am a passionate Flutter developer with a strong background in mobile and web development. 
+                    I hold a BSc in Computers and Information from Kafr El Sheikh University and a 4-month Flutter 
+                    Development Diploma from Route Academy. My expertise includes building responsive and 
+                    user-friendly mobile applications using Flutter, Dart, and state management tools like Cubit, 
+                    GetX, and Provider. I also have experience in web development with Django, HTML, and CSS.
+                </p>
+                <button id="read-more-btn">Read More</button>
+            </div>
         </div>
-
     </section>
 
 
@@ -140,7 +138,45 @@
 
     </main>
 
-    <script src="scripts.js"></script>
+    <footer id="footer">
+        <div class="footer-content">
+            <h2>Get in Touch</h2>
+           <br></br>
+            <div class="footer-links">
+                <a href="mailto:ahmedehab012033@gmail.com" class="footer-link">
+                    <i class="fas fa-envelope"></i> ahmedehab012033@gmail.com
+                </a>
+            </div>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ahmed-ehab-elsepaey-6a9b26214/" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=100008253607933&locale=ar_AR" target="_blank" class="social-icon">
+                    <i class="fab fa-facebook"></i>
+                </a>
+                <a href="https://wa.me/201203354574" target="_blank" class="social-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+    const readMoreBtn = document.getElementById("read-more-btn");
+    const overviewText = document.getElementById("overview-text");
+    const overviewContainer = document.querySelector(".overview");
+
+    readMoreBtn.addEventListener("click", function () {
+        overviewContainer.classList.toggle("expanded");
+        if (overviewContainer.classList.contains("expanded")) {
+            readMoreBtn.textContent = "Read Less";
+        } else {
+            readMoreBtn.textContent = "Read More";
+        }
+    });
+});
+    </script>
 
 
 
