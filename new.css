@@ -266,8 +266,9 @@ footer p {
     line-height: 1.6;
     margin: 0;
     overflow: hidden;
-    max-height: 3.2em; /* Show only 2 lines initially (1.6em per line) */
-    transition: max-height 0.3s ease; /* Smooth transition for expanding */
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Show only 2 lines initially */
+    -webkit-box-orient: vertical;
 }
 
 #read-more-btn {
@@ -287,7 +288,7 @@ footer p {
 
 /* Expanded state */
 .overview.expanded #overview-text {
-    max-height: 500px; /* A large enough value to show all text */
+    -webkit-line-clamp: unset; /* Show all lines */
 }
 /* Tablet View */
 @media (max-width: 768px){
