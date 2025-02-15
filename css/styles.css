@@ -136,52 +136,7 @@ main {
     padding-top: 50px;
     padding-bottom: 20%;
 }
-/* Footer Styles */
-footer {
-    background-color: #062441;
-    color: #B0BFD1;
-    padding: 40px 0;
-    text-align: center;
-    border-top: 1px solid lightgrey;
-}
 
-.footer-content {
-    max-width: 1024px;
-    margin: 0 auto;
-}
-
-footer h2 {
-    font-size: 2rem;
-    margin-bottom: 20px;
-}
-
-footer p {
-    font-size: 1rem;
-    margin-bottom: 20px;
-}
-
-footer ul {
-    list-style-type: none;
-    padding: 0;
-}
-
-footer ul li {
-    margin-bottom: 15px;
-}
-
-footer ul li a {
-    color: #B0BFD1;
-    text-decoration: none;
-    font-size: 1.2rem;
-    display: inline-flex;
-    align-items: center;
-    gap: 10px; /* Space between icon and text */
-}
-
-footer ul li a:hover {
-    color: #0D4370; /* Change color on hover */
-    text-decoration: underline;
-}
 
 /* Footer Styles */
 footer {

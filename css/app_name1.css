@@ -3,7 +3,7 @@ html {
     background-color: #062441;
 }
 body {
-    //background-image:url(images/Font_symbol_of_letter_A.svg);
+    background-image:url(images/Font_symbol_of_letter_A.svg);
     background-position: bottom center; 
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -38,6 +38,7 @@ header {
     border-bottom: 1px solid lightgrey;
 }
 
+
 .azure{
     height: 80px;
 }
@@ -60,7 +61,75 @@ header {
 .mob-wrapper {
     display: none;
 }
+/* Footer Styles */
+footer {
+    background-color: #062441;
+    color: #B0BFD1;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid lightgrey;
+}
 
+.footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+footer h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    line-height: 1.8;
+    color: #B0BFD1;
+    opacity: 0.9;
+}
+
+.footer-links {
+    margin-bottom: 30px;
+}
+
+.footer-link {
+    color: #B0BFD1;
+    text-decoration: none;
+    font-size: 1.2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border: 1px solid #0D4370;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.footer-link:hover {
+    background-color: #0D4370;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.social-icon {
+    color: #B0BFD1;
+    font-size: 1.8rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #0D4370;
+    transform: translateY(-5px);
+}
 section{
     padding-top: 50px;
     padding-bottom: 70px;
